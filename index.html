@@ -3,35 +3,41 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Nagaraj P K's beginner portfolio">
-  <title>Nagaraj P K | Portfolio</title>
+  <meta name="description" content="A simple task list app built for the EdBytes Full Stack Development internship.">
+  <title>My Task List | Nagaraj P K</title>
   <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
 </head>
 <body>
-  <header class="site-header">
-    <div class="wrap">
-      <p class="eyebrow">FULL STACK DEVELOPMENT INTERN</p>
-      <h1>Nagaraj P K</h1>
-      <p class="tagline">Learning by building, one project at a time.</p>
-    </div>
-  </header>
-  <main class="wrap">
-    <section class="panel" aria-labelledby="about-heading">
-      <p class="section-number">01 / INTRODUCTION</p>
-      <h2 id="about-heading">About me</h2>
-      <p>I'm a BE student interested in web development and building useful digital experiences. I enjoy learning how websites are structured, styled and made responsive. Through my Full Stack Development internship at EdBytes, I'm developing my practical skills by completing small projects and learning from each iteration.</p>
+  <main class="app-shell">
+    <header class="hero">
+      <p class="eyebrow">EDBYTES · MILESTONE 3</p>
+      <h1>My task list</h1>
+      <p class="subtitle">A simple space to capture the next thing to do.</p>
+    </header>
+
+    <section class="task-panel" aria-labelledby="add-heading">
+      <h2 id="add-heading">Add a task</h2>
+      <form id="form">
+        <label for="text">Task</label>
+        <div class="input-row">
+          <input id="text" name="task" type="text" maxlength="200"
+                 placeholder="e.g. Review HTML notes" autocomplete="off">
+          <button type="submit">Add task</button>
+        </div>
+      </form>
+      <p id="message" class="message" role="status" aria-live="polite"></p>
     </section>
-    <section class="panel" aria-labelledby="project-heading">
-      <p class="section-number">02 / SELECTED WORK</p>
-      <h2 id="project-heading">My project</h2>
-      <article class="project-card">
-        <div class="project-topline"><span class="project-label">INTERNSHIP MILESTONE</span><span class="project-index">01</span></div>
-        <h3>Responsive Personal Portfolio</h3>
-        <p>A simple two-section portfolio built with semantic HTML and responsive CSS. It introduces me and presents a project clearly on both desktop and mobile screens.</p>
-        <ul class="tags" aria-label="Technologies used"><li>HTML</li><li>CSS</li><li>Responsive design</li></ul>
-      </article>
+
+    <section class="task-panel" aria-labelledby="list-heading">
+      <div class="list-heading">
+        <h2 id="list-heading">Your tasks</h2>
+        <span id="count" class="count">0 tasks</span>
+      </div>
+      <ul id="list" class="task-list" aria-label="Task list"></ul>
+      <p id="empty" class="empty-state">No tasks yet. Add one above to get started.</p>
     </section>
+    <footer>Tasks are saved in this browser on this device using local storage.</footer>
   </main>
-  <footer class="wrap"><p>© 2026 Nagaraj P K <span aria-hidden="true">·</span> Built as an EdBytes learning project</p></footer>
 </body>
 </html>
