@@ -1,1 +1,8 @@
-
+"use strict";
+const list=document.getElementById("list"),form=document.getElementById("form"),input=document.getElementById("text"),message=document.getElementById("message"),count=document.getElementById("count"),empty=document.getElementById("empty"),STORAGE_KEY="practice-tasks";
+let tasks=[];
+function load(){try{const saved=JSON.parse(localStorage.getItem(STORAGE_KEY)||"[]");tasks=Array.isArray(saved)?saved.filter(item=>typeof item==="string"):[]}catch{tasks=[]}}
+function save(){localStorage.setItem(STORAGE_KEY,JSON.stringify(tasks))}
+function render(){list.replaceChildren();tasks.forEach((task,index)=>{const row=document.createElement("li");row.className="task-item";const text=document.createElement("span");text.className="task-text";text.textContent=task;const del=document.createElement("button");del.type="button";del.className="delete-button";del.textContent="Delete";del.setAttribute("aria-label",`Delete task: ${task}`);del.addEventListener("click",()=>{tasks.splice(index,1);save();render();message.textContent="Task deleted."});row.append(text,del);list.append(row)});count.textContent=`${tasks.length} ${tasks.length===1?"task":"tasks"}`;empty.hidden=tasks.length>0}
+form.addEventListener("submit",event=>{event.preventDefault();const value=input.value.trim();if(!value){message.textContent="Please enter a task before adding it.";input.focus();return}tasks.push(value);save();render();input.value="";input.focus();message.textContent="Task added and saved."});
+load();render();
