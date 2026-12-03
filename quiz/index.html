@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A three-question HTML, CSS and general knowledge practice quiz.">
+  <title>Three-question quiz | EdBytes</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="hero">
+      <p class="eyebrow">EDBYTES · MILESTONE 4</p>
+      <h1>Three-question quiz</h1>
+      <p>Choose an answer for each question and see your final score.</p>
+    </header>
+
+    <section class="quiz-card" aria-live="polite">
+      <div class="progress-row">
+        <span id="progress">QUESTION 1 OF 3</span>
+        <span id="progress-count">0 answered</span>
+      </div>
+      <div class="progress-track" aria-hidden="true"><div id="progress-fill"></div></div>
+
+      <div id="quiz">
+        <h2 id="question"></h2>
+        <div id="answers" class="answers"></div>
+        <p id="feedback" class="feedback" role="status" aria-live="polite"></p>
+        <button id="next" class="primary" type="button" disabled>Next question</button>
+      </div>
+
+      <div id="result" class="result" hidden>
+        <p class="eyebrow">QUIZ COMPLETE</p>
+        <h2>Your final score</h2>
+        <p id="final-score" class="score-number">0 / 3</p>
+        <p id="result-message"></p>
+        <button id="restart" class="primary" type="button">Try again</button>
+      </div>
+    </section>
+    <footer>Practice quiz · Your answers are used only to calculate this score.</footer>
+  </main>
+</body>
+</html>
