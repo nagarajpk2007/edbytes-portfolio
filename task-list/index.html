@@ -1,1 +1,6 @@
-
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="A simple task list app"><title>My Task List | Nagaraj P K</title><link rel="stylesheet" href="style.css"><script src="app.js" defer></script></head>
+<body><main class="app-shell"><header class="hero"><p class="eyebrow">EDBYTES · MILESTONE 3</p><h1>My task list</h1><p class="subtitle">A simple space to capture the next thing to do.</p></header>
+<section class="task-panel" aria-labelledby="add-heading"><h2 id="add-heading">Add a task</h2><form id="form"><label for="text">Task</label><div class="input-row"><input id="text" name="task" type="text" maxlength="200" placeholder="e.g. Review HTML notes" autocomplete="off"><button type="submit">Add task</button></div></form><p id="message" class="message" role="status" aria-live="polite"></p></section>
+<section class="task-panel" aria-labelledby="list-heading"><div class="list-heading"><h2 id="list-heading">Your tasks</h2><span id="count" class="count">0 tasks</span></div><ul id="list" class="task-list" aria-label="Task list"></ul><p id="empty" class="empty-state">No tasks yet. Add one above to get started.</p></section>
+<footer>Tasks are saved in this browser on this device using local storage.</footer></main></body></html>
