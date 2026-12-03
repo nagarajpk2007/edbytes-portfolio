@@ -1,0 +1,24 @@
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#17212b;--muted:#5d6b7c;--paper:#f2f5fa;--surface:#fff;--accent:#2857d8;--line:#dce4ef;--error:#b32d38;--success:#167447}
+body{margin:0;min-width:320px;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.shell{width:min(100% - 2rem,760px);margin:clamp(1.5rem,7vw,4.5rem) auto}
+.hero{padding:clamp(1.5rem,5vw,2.5rem);border-radius:20px 20px 0 0;background:#14243b;color:#fff}
+.eyebrow{margin:0 0 .55rem;color:#a9c4ff;font-size:.75rem;font-weight:800;letter-spacing:.14em}
+h1{margin:0;font-size:clamp(2rem,7vw,3.2rem);line-height:1.12;letter-spacing:-.04em}
+.hero>p:last-child{margin:.8rem 0 0;color:#d4deee}
+.calculator{padding:clamp(1.25rem,5vw,2.5rem);border:1px solid var(--line);border-top:0;border-radius:0 0 20px 20px;background:var(--surface);box-shadow:0 14px 36px rgb(20 36 59 / .05)}
+h2{margin:0 0 1.25rem;font-size:1.35rem}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+label{display:grid;gap:.4rem;font-weight:650}
+input{width:100%;min-width:0;padding:.8rem .9rem;border:1px solid #bdcadb;border-radius:11px;background:#fff;color:var(--ink);font:inherit}
+input:focus-visible,button:focus-visible{outline:3px solid #91b3ff;outline-offset:3px}
+.operations{display:grid;grid-template-columns:repeat(4,1fr);gap:.7rem;margin:1.25rem 0}
+.operations button,.clear-button{padding:.8rem .65rem;border:0;border-radius:11px;background:var(--accent);color:#fff;font:inherit;font-weight:750;cursor:pointer}
+.operations button:hover{background:#1d45b5}.operations span{display:block;font-size:1.3rem;line-height:1.1}
+.result-card{padding:1rem 1.1rem;border:1px solid var(--line);border-radius:13px;background:#f8faff}
+.result-label{margin:0;color:var(--accent);font-size:.72rem;font-weight:800;letter-spacing:.13em}
+.result{margin:.35rem 0 0;font-size:1.15rem;font-weight:700;overflow-wrap:anywhere}
+.result.error{color:var(--error)}.result.success{color:var(--success)}
+.clear-button{margin-top:1rem;background:#e9eef8;color:#233d6d}.clear-button:hover{background:#dce6f8}
+footer{padding:1rem .25rem;color:var(--muted);font-size:.85rem}
+@media(max-width:560px){.shell{width:min(100% - 1rem,760px);margin:1rem auto}.fields{grid-template-columns:1fr}.operations{grid-template-columns:repeat(2,1fr)}}

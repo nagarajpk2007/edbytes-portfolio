@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A four-operation calculator built for the EdBytes Full Stack Development internship.">
+  <title>Four-operation calculator | Nagaraj P K</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="hero">
+      <p class="eyebrow">EDBYTES · MILESTONE 5</p>
+      <h1>Four-operation calculator</h1>
+      <p>Enter two numbers and choose an operation.</p>
+    </header>
+    <section class="calculator" aria-labelledby="calc-heading">
+      <h2 id="calc-heading">Calculate</h2>
+      <div class="fields">
+        <label for="a">First number
+          <input id="a" name="a" type="number" step="any" inputmode="decimal" placeholder="e.g. 24">
+        </label>
+        <label for="b">Second number
+          <input id="b" name="b" type="number" step="any" inputmode="decimal" placeholder="e.g. 6">
+        </label>
+      </div>
+      <div id="operations" class="operations" aria-label="Calculator operations">
+        <button type="button" data-op="+">Add <span aria-hidden="true">+</span></button>
+        <button type="button" data-op="-">Subtract <span aria-hidden="true">−</span></button>
+        <button type="button" data-op="*">Multiply <span aria-hidden="true">×</span></button>
+        <button type="button" data-op="/">Divide <span aria-hidden="true">÷</span></button>
+      </div>
+      <section class="result-card" aria-live="polite" aria-atomic="true">
+        <p class="result-label">RESULT</p>
+        <p id="result" class="result">Choose an operation to see the result.</p>
+      </section>
+      <button id="clear" class="clear-button" type="button">Clear inputs</button>
+    </section>
+    <footer>EdBytes Full Stack Development · Milestone 5</footer>
+  </main>
+</body>
+</html>
